@@ -1,0 +1,4 @@
+pandas>=2.0
+numpy>=1.24
+great-expectations>=0.18
+splink>=4.0
